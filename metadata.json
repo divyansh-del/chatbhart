@@ -1,0 +1,8 @@
+{
+  "name": "ChatBharat Ultra v5.5",
+  "description": "Enterprise-grade Multi-Provider AI Platform with automatic failover, load balancing, and MD5 caching.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
